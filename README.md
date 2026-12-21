@@ -1,5 +1,4 @@
-cd C:\Users\Administrator\desktop
-@'
+
 # hw04-grade
 
 Grade calculator in Node.js using `if / else if / else`, a ternary operator for pass status, and a `switch` statement for messages.
@@ -26,4 +25,4 @@ Score: 100 | Grade: A | Status: passed | Excellent work.
 | 51 | E | Score: 51 \| Grade: E \| Status: passed \| Barely passed. |
 | 91 | A | Score: 91 \| Grade: A \| Status: passed \| Excellent work. |
 | 100 | A | Score: 100 \| Grade: A \| Status: passed \| Excellent work. |
-'@ | Set-Content -Path .\README.md -Encoding utf8
+
